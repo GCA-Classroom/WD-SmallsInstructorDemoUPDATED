@@ -318,6 +318,10 @@ p {
     flex-direction: column;
   }
 
+  #How_it_works .row {
+    flex-direction: column-reverse;
+  }
+
   #Why-Smalls .col-md-6,
   #How_it_works .col-md-6,
   #say_hello .col-md-6 {
